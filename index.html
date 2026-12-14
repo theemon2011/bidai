@@ -2065,17 +2065,10 @@
               class="w-full h-full object-cover transition duration-300 group-hover:scale-[1.02]"
             />
           </div>
-          <div class="mt-2.5 flex items-center justify-between gap-2 px-1">
+          <div class="mt-2.5 px-1 text-center">
             <p class="font-bnSerif text-xs text-sepiaMuted truncate">
               ${escapeHtml(cap)}
             </p>
-            <button
-              type="button"
-              id="changeSinglePhotoBtn"
-              class="shrink-0 px-2.5 py-1 rounded-full bg-paperWarm border border-goldEmbroidery/45 text-[11px] font-semibold text-maroonInk hover:bg-maroonInk hover:text-paperCard transition cursor-pointer"
-            >
-              📷 ছবি যোগ করুন
-            </button>
           </div>
         `;
 
@@ -2093,15 +2086,6 @@
               lb.classList.remove('hidden');
               lb.classList.add('flex');
             }
-          });
-        }
-
-        const changeBtn = document.getElementById('changeSinglePhotoBtn');
-        const fileInput = document.getElementById('couplePhotoInput');
-        if (changeBtn && fileInput) {
-          changeBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            fileInput.click();
           });
         }
       }
